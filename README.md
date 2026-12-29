@@ -1,6 +1,6 @@
 # eel-conformance
 
-An executable specification of EEL2, the expression language MilkDrop presets are written in: the dialect of ns-eel that `per_frame`, `per_pixel`, `per_point` and `init` blocks use. There has never been a written specification for this language, only implementations that disagree with each other. This corpus is an attempt at one. Every rule is a case with a program, an input state and a required output state, so conformance is something you run rather than something you argue about.
+An executable specification of EEL2, the expression language MilkDrop presets are written in: the dialect of ns-eel that `per_frame`, `per_pixel`, `per_point` and `init` blocks use. Cockos documents EEL2 in prose. This corpus pins the MilkDrop dialect's behaviour as cases instead: each rule is a program, an input state and a required output state, so conformance is something you run rather than something you argue about.
 
 The cases are plain JSON with a JSON Schema. Running them requires nothing from this package: a C++, Rust or JavaScript engine can read `cases/*.json` directly. The TypeScript loader and harness are a convenience for engines that live in that ecosystem.
 
